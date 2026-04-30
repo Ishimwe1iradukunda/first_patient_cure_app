@@ -1,0 +1,16 @@
+{
+  "name": "First Patient Cure",
+  "short_name": "Patient Cure",
+  "description": "A mobile-first living appointment guide for patients.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7fbfa",
+  "theme_color": "#15705f",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
